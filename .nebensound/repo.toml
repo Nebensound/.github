@@ -5,4 +5,5 @@
 # tree. "none" applies no preset: nothing here is built or published.
 
 [repo]
+audience = "public"
 pipeline = "none"
